@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- Background -->
+  <rect width="512" height="512" rx="80" fill="#315762"/>
+  <!-- Letter K -->
+  <text
+    x="80" y="380"
+    font-family="Arial Black, Inter, sans-serif"
+    font-weight="900"
+    font-size="340"
+    fill="white"
+  >K</text>
+  <!-- Orange dot accent -->
+  <circle cx="390" cy="380" r="40" fill="#E9631A"/>
+</svg>

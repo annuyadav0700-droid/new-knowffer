@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 80" width="320" height="80">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Inter:wght@900&amp;display=swap');
+    </style>
+  </defs>
+  <text
+    x="0" y="62"
+    font-family="Inter, Arial Black, sans-serif"
+    font-weight="900"
+    font-size="64"
+    letter-spacing="-2"
+    fill="#315762"
+  >Know</text>
+  <text
+    x="178" y="62"
+    font-family="Inter, Arial Black, sans-serif"
+    font-weight="900"
+    font-size="64"
+    letter-spacing="-2"
+    fill="#E9631A"
+  >ffers.</text>
+</svg>

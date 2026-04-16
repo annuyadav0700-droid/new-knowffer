@@ -1,0 +1,128 @@
+/* Custom Global Design System for Knowffer */
+:root {
+  /* ── Brand Palette ── */
+  --orange:      #E9631A;
+  --orange-dark: #c9521a;
+  --orange-light: rgba(233, 99, 26, 0.15);
+
+  --slate:       #315762;
+  --slate-dark:  #22404a;
+  --slate-light: rgba(49, 87, 98, 0.12);
+
+  --green:       #ABC270;
+  --green-dark:  #8fa552;
+  --green-light: rgba(171, 194, 112, 0.18);
+
+  --flash-white: #EFEFEF;
+
+  /* ── Semantic Tokens ── */
+  --primary:     var(--slate);
+  --secondary:   var(--orange);
+  --accent:      var(--green);
+
+  --background:  var(--flash-white);
+  --foreground:  #1a2025;          /* near-black for text */
+  --muted:       #5a7a85;          /* medium slate for subtext */
+
+  --surface:     #ffffff;
+  --border:      #d4dde0;
+
+  --radius-sm:   0.25rem;
+  --radius-md:   0.5rem;
+  --radius-lg:   1rem;
+  --radius-full: 9999px;
+
+  --shadow-sm:   0 1px 2px 0 rgb(49 87 98 / 0.08);
+  --shadow-md:   0 4px 16px -2px rgb(49 87 98 / 0.14), 0 2px 6px -2px rgb(49 87 98 / 0.08);
+  --shadow-lg:   0 10px 30px -4px rgb(49 87 98 / 0.18), 0 4px 10px -4px rgb(49 87 98 / 0.10);
+
+  --font-sans:   'Inter', system-ui, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+html,
+body {
+  max-width: 100vw;
+  overflow-x: hidden;
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  line-height: 1.5;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* ── Utilities ── */
+.glass {
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(212, 221, 224, 0.4);
+}
+
+.text-gradient {
+  background: linear-gradient(135deg, var(--orange), var(--green));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* ── Animations ── */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.6s ease-out forwards;
+}
+
+/* ── Button Component ── */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.75rem 1.5rem;
+  border-radius: var(--radius-md);
+  font-weight: 600;
+  transition: all 0.2s ease;
+  cursor: pointer;
+  border: none;
+}
+
+.btn-primary {
+  background-color: var(--orange);
+  color: white;
+  box-shadow: 0 4px 16px rgba(233, 99, 26, 0.35);
+}
+
+.btn-primary:hover {
+  background-color: var(--orange-dark);
+  transform: translateY(-1px);
+  box-shadow: 0 8px 24px rgba(233, 99, 26, 0.45);
+}
+
+.btn-outline {
+  background-color: transparent;
+  color: var(--foreground);
+  border: 1px solid var(--border);
+}
+
+.btn-outline:hover {
+  background-color: var(--surface);
+}
+
+/* ── Layout Elements ── */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
